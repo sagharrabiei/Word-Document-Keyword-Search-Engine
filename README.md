@@ -116,7 +116,7 @@ project/
 
 ---
 
-## Key Highlights (Resume-Friendly)
+## Key Highlights
 
 - Designed and developed a **desktop search engine for Word documents**  
 - Implemented **custom keyword extraction using regular expressions**  
