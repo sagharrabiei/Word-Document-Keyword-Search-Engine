@@ -1,4 +1,4 @@
-# Word Document Keyword Search Engine
+# Steel Data Query Engine
 
 A desktop application for **extracting, indexing, and searching keywords from Word (.docx) documents** with an intuitive GUI and fast database-backed search.
 
